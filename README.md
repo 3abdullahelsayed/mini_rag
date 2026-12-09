@@ -21,3 +21,18 @@ $ conda create -n mini-rag python=3.8
 $ conda  activate mini-rag
 '''
 
+## Installation
+
+### Install the required packeges 
+
+'''bash
+$ pip install -r requirments.txt
+'''
+
+### setup the environment variables 
+
+'''bash 
+& s .env.example .env
+'''
+
+Set your environment variables in the .env file. Like OPENAI_API_KEY value.
