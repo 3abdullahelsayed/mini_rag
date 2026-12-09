@@ -4,7 +4,7 @@ This is minimal implementation of the RAG model for question answering.
 
 ## Requirements
 
-python 3.8 or later 
+python 3.11 or later 
 
 #### install python using MiniConda
 
